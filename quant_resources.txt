@@ -1,0 +1,30 @@
+
+01 - Find Ideas
+SSRN: https://www.ssrn.com/
+arXiv: https://arxiv.org/
+Alpha Architect: https://alphaarchitect.com/
+
+02 - Build Your Foundation
+Advances in Financial Machine Learning
+Algorithmic Trading - Ernst
+Quantitative Trading - Ernest Chan
+
+03 - Get Data
+Yahoo Finance: https://finance.yahoo.com/
+Kaggle: https://www.kaggle.com/
+Databento: https://databento.com/
+
+04 - Build + Backtest
+QuantConnect: https://www.quantconnect.com/
+NautilusTrader: https://nautilustrader.io/
+vectorbt: https://vectorbt.dev/
+
+05 - Research Tools
+OpenBB: https://openbb.co/
+KDB-X:  https://kx.com/products/kdb-x/
+Jupyter: https://jupyter.org/
+
+06 - Study Real Research
+AQR Research: https://www.aqr.com/Insights/Research
+2 Sigma Research: https://www.twosigma.com/insights/
+
